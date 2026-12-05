@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Generate setlist_bula_damu.pdf — marcadores del proyecto para Damu (batería).
+"""Generate setlist_pueyrredon_damu.pdf — marcadores del proyecto para Damu (batería).
 
-Club Cultural Bula 10/10/2026, mismos temas que La Cúpula 26/09/2026. Tinta
-invertida (fondo blanco) para gastar menos tinta. Suma el QR de la Unión al pie
-(haciaelocaso.com/union/?src=setlist), igual que la lista de la banda.
+Salón Pueyrredón 05/12/2026 (Bye Bye Party). Reciclado de la lista de Bula
+10/10/2026: tinta invertida (fondo blanco) y QR de la Unión al pie
+(haciaelocaso.com/union/?src=setlist). Los marcadores que no hace falta apretar
+van tachados.
 """
 
 import base64, io, pathlib
@@ -59,9 +60,7 @@ for marker, songs, press in GROUPS:
         else f'<span class="dsong">{s}</span>'
         for s in songs
     )
-    if not press:
-        songs_html += '<span class="nopress">No hace falta apretar el marcador</span>'
-    trigger_html = marker
+    trigger_html = marker if press else f'<span class="strike">{marker}</span>'
     rows_html.append(f"""
     <div class="drow{'' if press else ' drow--free'}">
       <span class="trigger">{trigger_html}</span>
@@ -187,16 +186,17 @@ html_src = f"""<!DOCTYPE html>
   }}
 
   /* ── MARCADOR QUE NO HACE FALTA APRETAR ── */
-  .drow--free .trigger {{
-    color: rgba(10,10,12,0.3);
-  }}
-  .nopress {{
-    font-family: 'Share Tech Mono', monospace;
-    font-size: 13px;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    color: rgba(10,10,12,0.6);
-    margin-top: 2px;
+  .strike {{ position: relative; display: inline-block; }}
+  .strike::after {{
+    content: "";
+    position: absolute;
+    left: -4px;
+    right: -4px;
+    top: 50%;
+    height: 6px;
+    margin-top: -3px;
+    background: #0a0a0c;
+    transform: rotate(-20deg);
   }}
 
   /* ── BLOQUE UNIÓN (QR) ── */
