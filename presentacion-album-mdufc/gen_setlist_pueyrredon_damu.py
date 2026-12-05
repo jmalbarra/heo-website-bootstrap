@@ -4,7 +4,7 @@
 Salón Pueyrredón 05/12/2026 (Bye Bye Party). Reciclado de la lista de Bula
 10/10/2026: tinta invertida (fondo blanco) y QR de la Unión al pie
 (haciaelocaso.com/union/?src=setlist). Los marcadores que no hace falta apretar
-van tachados.
+van en gris y tachados.
 """
 
 import base64, io, pathlib
@@ -186,7 +186,7 @@ html_src = f"""<!DOCTYPE html>
   }}
 
   /* ── MARCADOR QUE NO HACE FALTA APRETAR ── */
-  .strike {{ position: relative; display: inline-block; }}
+  .strike {{ position: relative; display: inline-block; color: rgba(10,10,12,0.3); }}
   .strike::after {{
     content: "";
     position: absolute;
@@ -195,7 +195,7 @@ html_src = f"""<!DOCTYPE html>
     top: 50%;
     height: 6px;
     margin-top: -3px;
-    background: #0a0a0c;
+    background: rgba(10,10,12,0.55);
     transform: rotate(-20deg);
   }}
 
