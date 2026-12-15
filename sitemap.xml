@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Las páginas públicas del sitio. Si se suma una página que tiene que
+     aparecer en buscadores o IAs, va acá. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://haciaelocaso.com/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://haciaelocaso.com/escucha</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://haciaelocaso.com/presskit.html</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://haciaelocaso.com/tienda/</loc></url>
+  <url><loc>https://haciaelocaso.com/union/</loc></url>
+  <url><loc>https://haciaelocaso.com/n0m10s/</loc></url>
+  <url><loc>https://haciaelocaso.com/llms.txt</loc><lastmod>2026-12-15</lastmod></url>
+</urlset>

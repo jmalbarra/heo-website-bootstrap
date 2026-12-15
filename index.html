@@ -3,13 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <meta name="description" content="Hacia el Ocaso — Mitos De Un Futuro Cercano. Metal desde Buenos Aires.">
-  <meta property="og:title" content="Hacia el Ocaso">
-  <meta property="og:description" content="Mitos De Un Futuro Cercano — Nuevo álbum. Show 10 de octubre en Bula, CABA.">
-  <meta property="og:image" content="images/nosotros.jpeg">
+  <meta name="description" content="Hacia el Ocaso es una banda de metal alternativo de Buenos Aires, activa desde 2014. Su último disco es Mitos De Un Futuro Cercano (2026), doce temas entre máquinas y corazón humano.">
+  <link rel="canonical" href="https://haciaelocaso.com/">
+  <meta property="og:site_name" content="Hacia el Ocaso">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:title" content="Hacia el Ocaso · Metal alternativo de Buenos Aires">
+  <meta property="og:description" content="Mitos De Un Futuro Cercano, el nuevo disco: doce temas entre máquinas y corazón humano. Ya disponible en Spotify y YouTube.">
+  <meta property="og:image" content="https://haciaelocaso.com/images/nosotros.jpeg">
+  <meta property="og:image:alt" content="Hacia el Ocaso, la banda">
+  <meta property="og:url" content="https://haciaelocaso.com/">
   <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#050507">
-  <title>Hacia el Ocaso</title>
+  <title>Hacia el Ocaso · Metal alternativo de Buenos Aires</title>
+  <link rel="alternate" type="text/plain" title="Resumen para IAs" href="/llms.txt">
   <link rel="icon" href="images/favicon.ico" type="image/x-icon">
 
   <!-- Fonts -->
@@ -17,11 +24,590 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@300;400;500&family=Orbitron:wght@500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="css/heo-v2.css?v=3">
+  <link rel="stylesheet" href="css/heo-v2.css?v=4">
 
   <!-- Medición: pixel de Meta, GA4 y eventos. El ID vive en ese archivo y
        en ningún otro lado, así que no hay <noscript> con el ID acá. -->
   <script src="js/heo-track.js?v=2026-11-02"></script>
+
+  <!-- Datos estructurados (schema.org). Es lo que leen Google y los
+       asistentes de IA para entender quién es la banda, qué discos tiene y
+       cómo encontrarla. Si cambia la formación, un disco o una red, va acá
+       también, y las preguntas frecuentes tienen que decir lo mismo que la
+       sección visible #preguntas. -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://haciaelocaso.com/#sitio",
+      "url": "https://haciaelocaso.com/",
+      "name": "Hacia el Ocaso",
+      "inLanguage": "es-AR",
+      "publisher": {
+        "@id": "https://haciaelocaso.com/#banda"
+      },
+      "about": {
+        "@id": "https://haciaelocaso.com/#banda"
+      }
+    },
+    {
+      "@type": "MusicGroup",
+      "@id": "https://haciaelocaso.com/#banda",
+      "name": "Hacia el Ocaso",
+      "alternateName": "HEO",
+      "url": "https://haciaelocaso.com/",
+      "logo": "https://haciaelocaso.com/images/ojo-goth-blanco.png",
+      "image": "https://haciaelocaso.com/images/nosotros.jpeg",
+      "description": "Banda de metal alternativo de Buenos Aires, Argentina, activa desde 2014. Fusiona metal moderno, metalcore, rock y emo, con letras sobre la lucha interna, la búsqueda de identidad, la crítica social y el deseo de conexión.",
+      "genre": [
+        "Metal alternativo",
+        "Metalcore",
+        "Metal moderno",
+        "Post-hardcore"
+      ],
+      "foundingDate": "2014",
+      "foundingLocation": {
+        "@type": "Place",
+        "name": "Buenos Aires, Argentina"
+      },
+      "location": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Buenos Aires",
+          "addressCountry": "AR"
+        }
+      },
+      "email": "ocasomcore@gmail.com",
+      "member": [
+        {
+          "@type": "OrganizationRole",
+          "roleName": "Voces",
+          "member": {
+            "@type": "Person",
+            "name": "Juanma Albarracín",
+            "sameAs": [
+              "https://www.instagram.com/srjuanma"
+            ]
+          }
+        },
+        {
+          "@type": "OrganizationRole",
+          "roleName": "Guitarra y voces",
+          "member": {
+            "@type": "Person",
+            "name": "Démian Zapiola",
+            "sameAs": [
+              "https://www.instagram.com/demian.heo"
+            ]
+          }
+        },
+        {
+          "@type": "OrganizationRole",
+          "roleName": "Guitarra",
+          "member": {
+            "@type": "Person",
+            "name": "Nelo Fernández",
+            "sameAs": [
+              "https://www.instagram.com/nelo__fernandez"
+            ]
+          }
+        },
+        {
+          "@type": "OrganizationRole",
+          "roleName": "Bajo y voces",
+          "member": {
+            "@type": "Person",
+            "name": "Poli Abdusetir",
+            "sameAs": [
+              "https://www.instagram.com/loco_poli"
+            ]
+          }
+        },
+        {
+          "@type": "OrganizationRole",
+          "roleName": "Batería",
+          "member": {
+            "@type": "Person",
+            "name": "Damián Bonesi",
+            "sameAs": [
+              "https://www.instagram.com/damibonesi"
+            ]
+          }
+        }
+      ],
+      "album": [
+        {
+          "@id": "https://haciaelocaso.com/#mitos-de-un-futuro-cercano"
+        },
+        {
+          "@id": "https://haciaelocaso.com/#trscndr"
+        },
+        {
+          "@id": "https://haciaelocaso.com/#amanecer"
+        }
+      ],
+      "sameAs": [
+        "https://www.instagram.com/heo.oficial",
+        "https://www.youtube.com/@heo.oficial",
+        "https://open.spotify.com/artist/0qWTEFLLXPxzWbTqjg8QXu",
+        "https://linktr.ee/haciaelocaso"
+      ]
+    },
+    {
+      "@type": "MusicAlbum",
+      "@id": "https://haciaelocaso.com/#mitos-de-un-futuro-cercano",
+      "name": "Mitos De Un Futuro Cercano",
+      "byArtist": {
+        "@id": "https://haciaelocaso.com/#banda"
+      },
+      "datePublished": "2026-09-17",
+      "albumProductionType": "https://schema.org/StudioAlbum",
+      "albumReleaseType": "https://schema.org/AlbumRelease",
+      "genre": [
+        "Metal alternativo",
+        "Metalcore"
+      ],
+      "inLanguage": "es",
+      "numTracks": 12,
+      "description": "Disco conceptual donde la humanidad le confiesa a la Tierra su propio final, la tecnología promete paraísos que se pagan con el alma y, entre máquinas y corazón humano, todavía queda lugar para despertar. Anticipado por los singles Erial, Cifra y Cae el Velo.",
+      "image": "https://haciaelocaso.com/images/mdufc-tapa.jpg",
+      "url": "https://haciaelocaso.com/escucha",
+      "sameAs": [
+        "https://open.spotify.com/album/78mapk8m7x0773C0wxsSwy"
+      ],
+      "track": {
+        "@type": "ItemList",
+        "numberOfItems": 12,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "MusicRecording",
+              "name": "Intronicte",
+              "byArtist": {
+                "@id": "https://haciaelocaso.com/#banda"
+              },
+              "url": "https://open.spotify.com/track/68JTF9FvHvOjDBJIiw77OF"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "MusicRecording",
+              "name": "Erial",
+              "byArtist": {
+                "@id": "https://haciaelocaso.com/#banda"
+              },
+              "url": "https://open.spotify.com/track/6R7TAMMJevYXkU7D1mwEvj"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": "MusicRecording",
+              "name": "Parias",
+              "byArtist": {
+                "@id": "https://haciaelocaso.com/#banda"
+              },
+              "url": "https://open.spotify.com/track/5F72tR0bk13gPUQrQ0q4kh"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+              "@type": "MusicRecording",
+              "name": "Mitos De Un Futuro Cercano",
+              "byArtist": {
+                "@id": "https://haciaelocaso.com/#banda"
+              },
+              "url": "https://open.spotify.com/track/62luIT5gtUMpImUPjqEwyl"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "item": {
+              "@type": "MusicRecording",
+              "name": "Cifra",
+              "byArtist": {
+                "@id": "https://haciaelocaso.com/#banda"
+              },
+              "url": "https://open.spotify.com/track/1MZ5DjHIreojxKW1gCHe6y"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "item": {
+              "@type": "MusicRecording",
+              "name": "Gaia",
+              "byArtist": {
+                "@id": "https://haciaelocaso.com/#banda"
+              },
+              "url": "https://open.spotify.com/track/1RiENIr2qOh8yPcMyLNXCx"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "item": {
+              "@type": "MusicRecording",
+              "name": "Sicofante",
+              "byArtist": {
+                "@id": "https://haciaelocaso.com/#banda"
+              },
+              "url": "https://open.spotify.com/track/1U2If5cjdH5QAsZIB9DTeN"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "item": {
+              "@type": "MusicRecording",
+              "name": "Anamnesis",
+              "byArtist": {
+                "@id": "https://haciaelocaso.com/#banda"
+              },
+              "url": "https://open.spotify.com/track/4swTtcUKN4jvq4Cm9w4Tbm"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
+            "item": {
+              "@type": "MusicRecording",
+              "name": "Lo Que Siento",
+              "byArtist": {
+                "@id": "https://haciaelocaso.com/#banda"
+              },
+              "url": "https://open.spotify.com/track/6V6W26IzwygZmk7IaWEhO1"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 10,
+            "item": {
+              "@type": "MusicRecording",
+              "name": "Cae El Velo",
+              "byArtist": {
+                "@id": "https://haciaelocaso.com/#banda"
+              },
+              "url": "https://open.spotify.com/track/0VjFiiwEl0iHdfoulKLPZk"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 11,
+            "item": {
+              "@type": "MusicRecording",
+              "name": "Conexión",
+              "byArtist": {
+                "@id": "https://haciaelocaso.com/#banda"
+              },
+              "url": "https://open.spotify.com/track/0Ge5ZlpL6ahDmVJRZZydDZ"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 12,
+            "item": {
+              "@type": "MusicRecording",
+              "name": "Haciaelocaso.com/union",
+              "byArtist": {
+                "@id": "https://haciaelocaso.com/#banda"
+              },
+              "url": "https://open.spotify.com/track/0vVOAAEKwq5H7dGoz2Ulh1"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "MusicAlbum",
+      "@id": "https://haciaelocaso.com/#trscndr",
+      "name": "TRSCNDR",
+      "alternateName": "Trascender",
+      "byArtist": {
+        "@id": "https://haciaelocaso.com/#banda"
+      },
+      "datePublished": "2020",
+      "albumProductionType": "https://schema.org/StudioAlbum",
+      "albumReleaseType": "https://schema.org/AlbumRelease",
+      "numTracks": 10,
+      "sameAs": [
+        "https://open.spotify.com/album/3JY6VlXseXt9KfxXYojHXW"
+      ],
+      "track": {
+        "@type": "ItemList",
+        "numberOfItems": 10,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "MusicRecording",
+              "name": "Alētheia",
+              "byArtist": {
+                "@id": "https://haciaelocaso.com/#banda"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "MusicRecording",
+              "name": "Espejos",
+              "byArtist": {
+                "@id": "https://haciaelocaso.com/#banda"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": "MusicRecording",
+              "name": "Hoy Te Busqué",
+              "byArtist": {
+                "@id": "https://haciaelocaso.com/#banda"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+              "@type": "MusicRecording",
+              "name": "Infierno",
+              "byArtist": {
+                "@id": "https://haciaelocaso.com/#banda"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "item": {
+              "@type": "MusicRecording",
+              "name": "Lágrimas",
+              "byArtist": {
+                "@id": "https://haciaelocaso.com/#banda"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "item": {
+              "@type": "MusicRecording",
+              "name": "Áskesis",
+              "byArtist": {
+                "@id": "https://haciaelocaso.com/#banda"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "item": {
+              "@type": "MusicRecording",
+              "name": "En las Sombras",
+              "byArtist": {
+                "@id": "https://haciaelocaso.com/#banda"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "item": {
+              "@type": "MusicRecording",
+              "name": "Más Allá de Mis Ojos",
+              "byArtist": {
+                "@id": "https://haciaelocaso.com/#banda"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
+            "item": {
+              "@type": "MusicRecording",
+              "name": "Ataraxia",
+              "byArtist": {
+                "@id": "https://haciaelocaso.com/#banda"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 10,
+            "item": {
+              "@type": "MusicRecording",
+              "name": "Trascender",
+              "byArtist": {
+                "@id": "https://haciaelocaso.com/#banda"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "MusicAlbum",
+      "@id": "https://haciaelocaso.com/#amanecer",
+      "name": "Amanecer",
+      "byArtist": {
+        "@id": "https://haciaelocaso.com/#banda"
+      },
+      "datePublished": "2016",
+      "albumProductionType": "https://schema.org/StudioAlbum",
+      "albumReleaseType": "https://schema.org/EPRelease",
+      "sameAs": [
+        "https://open.spotify.com/album/1wbRI0DA5Bmfn3LaHNG7xO"
+      ]
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Hacia el Ocaso en La Cúpula Bar",
+      "startDate": "2026-09-26",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "location": {
+        "@type": "Place",
+        "name": "La Cúpula Bar",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "San Justo, Buenos Aires",
+          "addressCountry": "AR"
+        }
+      },
+      "performer": [
+        {
+          "@id": "https://haciaelocaso.com/#banda"
+        },
+        {
+          "@type": "MusicGroup",
+          "name": "Sentencia Previa"
+        },
+        {
+          "@type": "MusicGroup",
+          "name": "Cardinals"
+        }
+      ],
+      "organizer": {
+        "@id": "https://haciaelocaso.com/#banda"
+      }
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Hacia el Ocaso en vivo en Bula",
+      "startDate": "2026-10-10T19:00:00-03:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "location": {
+        "@type": "Place",
+        "name": "Bula",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "CABA",
+          "addressCountry": "AR"
+        }
+      },
+      "performer": [
+        {
+          "@id": "https://haciaelocaso.com/#banda"
+        },
+        {
+          "@type": "MusicGroup",
+          "name": "INYOURHANDS"
+        },
+        {
+          "@type": "MusicGroup",
+          "name": "Instante"
+        },
+        {
+          "@type": "MusicGroup",
+          "name": "Nihil"
+        }
+      ],
+      "organizer": {
+        "@id": "https://haciaelocaso.com/#banda"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://haciaelocaso.com/#preguntas",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Qué música hace Hacia el Ocaso?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Metal alternativo argentino. Mezcla metal moderno, metalcore, rock y emo, con influencias del post-hardcore, el metalcore y el deathcore anglosajón."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿De dónde es la banda y desde cuándo toca?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "De Buenos Aires, Argentina. Arrancó en la escena local en 2014."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Quiénes integran Hacia el Ocaso?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Juanma Albarracín (voces), Démian Zapiola (guitarra y voces), Nelo Fernández (guitarra), Poli Abdusetir (bajo y voces) y Damián Bonesi (batería)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuál es el último disco?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mitos De Un Futuro Cercano, salido el 17 de septiembre de 2026: doce temas en un disco conceptual sobre la humanidad, la tecnología y el despertar. Lo anticiparon los singles Erial, Cifra y Cae el Velo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué otros discos tiene?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Amanecer EP (2016) y TRSCNDR (2020), su primer larga duración."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Dónde se puede escuchar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En Spotify, YouTube y las demás plataformas digitales."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo contacto a la banda para shows o prensa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Por mail a ocasomcore@gmail.com, para booking, prensa y management. El kit de prensa está en haciaelocaso.com/presskit.html."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
 </head>
 
 <body>
@@ -540,12 +1126,59 @@
         primeros pasos en la escena local de Buenos Aires en 2014. A principios de 2016 publica
         <em>Amanecer EP</em>, su primer material de estudio, y en 2020 lanza <em>TRSCNDR</em>
         ("trascender"), su primer disco largo, con influencias que van del metal al rock, el pop,
-        el trap y el EDM. Actualmente prepara su nuevo trabajo,
-        <strong>Mitos De Un Futuro Cercano</strong>.
+        el trap y el EDM. En 2026 publica <strong>Mitos De Un Futuro Cercano</strong>, un disco
+        conceptual de doce temas anticipado por los singles <em>Erial</em>, <em>Cifra</em> y
+        <em>Cae el Velo</em>.
         <br><br>
         La agrupación está integrada por Juanma Albarracín (voz), Démian Zapiola (guitarra y voz),
         Nelo Fernández (guitarra y voz), Damián Bonesi (batería) y Poli Abdusetir (bajo y voz).
       </p>
+    </div>
+  </section>
+
+
+  <!-- ======================================================
+       PREGUNTAS FRECUENTES
+       Lo mismo que el FAQPage del <head>: si se cambia una respuesta acá,
+       se cambia allá también.
+       ====================================================== -->
+  <section id="preguntas" class="section">
+    <div class="container">
+      <header class="section__header">
+        <span class="section__label">// faq</span>
+        <h2 class="section__title">Preguntas</h2>
+      </header>
+
+      <div class="faq-list reveal">
+        <details class="faq-item">
+          <summary class="faq-item__q">¿Qué música hace Hacia el Ocaso?</summary>
+          <p class="faq-item__a">Metal alternativo argentino. Mezcla metal moderno, metalcore, rock y emo, con influencias del post-hardcore, el metalcore y el deathcore anglosajón.</p>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-item__q">¿De dónde es la banda y desde cuándo toca?</summary>
+          <p class="faq-item__a">De Buenos Aires, Argentina. Arrancó en la escena local en 2014.</p>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-item__q">¿Quiénes integran Hacia el Ocaso?</summary>
+          <p class="faq-item__a">Juanma Albarracín (voces), Démian Zapiola (guitarra y voces), Nelo Fernández (guitarra), Poli Abdusetir (bajo y voces) y Damián Bonesi (batería).</p>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-item__q">¿Cuál es el último disco?</summary>
+          <p class="faq-item__a">Mitos De Un Futuro Cercano, salido el 17 de septiembre de 2026: doce temas en un disco conceptual sobre la humanidad, la tecnología y el despertar. Lo anticiparon los singles Erial, Cifra y Cae el Velo.</p>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-item__q">¿Qué otros discos tiene?</summary>
+          <p class="faq-item__a">Amanecer EP (2016) y TRSCNDR (2020), su primer larga duración.</p>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-item__q">¿Dónde se puede escuchar?</summary>
+          <p class="faq-item__a">En Spotify, YouTube y las demás plataformas digitales.</p>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-item__q">¿Cómo contacto a la banda para shows o prensa?</summary>
+          <p class="faq-item__a">Por mail a <a href="mailto:ocasomcore@gmail.com">ocasomcore@gmail.com</a>, para booking, prensa y management. El kit de prensa está en <a href="/presskit.html">haciaelocaso.com/presskit.html</a>.</p>
+        </details>
+      </div>
     </div>
   </section>
 

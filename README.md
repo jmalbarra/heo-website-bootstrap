@@ -37,6 +37,7 @@
 | **`presentacion-album-mdufc/`** | Show en vivo: setlist con desbloqueo, letras, operador, y **foto para redes** (share). |
 | **`manager/`** | Redirect oculto (noindex) al panel interno de la banda en Vercel. |
 | **`escucha.html`** | Smart link del disco: la URL que reciben los anuncios. Spotify arriba, reproductor propio y YouTube abajo. |
+| **Buscadores e IAs** | `robots.txt`, `sitemap.xml`, `llms.txt` y datos estructurados schema.org en `index.html`, `presskit.html` y `escucha.html` (banda, discos, temas, shows y preguntas frecuentes). Si cambia la formación, un disco o una red, se actualiza en esos cuatro lugares. |
 | **Assets globales** | `css/`, `js/`, `images/` (incluyendo `merch/`), `fonts/`. |
 | **CI/CD** | GitHub Actions: mirror SFTP a staging (`develop`) y producción (`main`). |
 
