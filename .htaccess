@@ -77,3 +77,10 @@
 		Header set Cache-Control "public, max-age=2592000"
 	</FilesMatch>
 </IfModule>
+
+
+# llms.txt, robots.txt y sitemap.xml en UTF-8. Sin esto, algunos servidores
+# los mandan sin charset y las tildes y la ñ llegan rotas a quien los lee.
+<IfModule mod_mime.c>
+	AddCharset utf-8 .txt .xml
+</IfModule>

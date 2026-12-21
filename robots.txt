@@ -1,0 +1,33 @@
+# Hacia el Ocaso — haciaelocaso.com
+#
+# Todo lo público se puede leer y citar, también los asistentes de IA.
+# Los nombres de abajo son los que usan hoy los buscadores y las IAs; están
+# explícitos para que nadie dude de que pueden pasar.
+# Lo único cerrado son las herramientas internas de la banda.
+
+User-agent: *
+Allow: /
+Disallow: /manager/
+Disallow: /union/panel
+Disallow: /presentacion-album-mdufc/operator.html
+Disallow: /staging/
+
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: meta-externalagent
+User-agent: CCBot
+Allow: /
+Disallow: /manager/
+Disallow: /union/panel
+Disallow: /presentacion-album-mdufc/operator.html
+Disallow: /staging/
+
+Sitemap: https://haciaelocaso.com/sitemap.xml
